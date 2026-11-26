@@ -13,7 +13,7 @@ Noble \cite{noble1962modification} adaptó posteriormente dicho formalismo a las
 
 En el trazado de superficie, esta actividad se manifiesta como una secuencia característica de deflexiones: la onda P, correspondiente a la despolarización auricular; el complejo QRS, asociado a la despolarización ventricular; y la onda T, que refleja la repolarización ventricular. La interpretación sistemática de estas deflexiones y de los intervalos que las separan constituye una competencia clínica fundamental \cite{zumba2023evaluacion}.
 
-Resulta relevante para esta investigación que la morfología considerada normal no es única. Corrado et al. \cite{corrado2009twelve} documentan que en atletas altamente entrenados la bradicardia sinusal alcanza prevalencias de hasta el 80\%, el bloqueo auriculoventricular de primer grado el 35\% y la repolarización temprana entre el 50\% y el 80\%, sin que ello constituya patología. La frontera entre variante fisiológica y hallazgo patológico depende del contexto demográfico del sujeto, lo que subraya la necesidad de parametrizar dicho contexto en cualquier generador de señales sintéticas.
+Resulta relevante para esta investigación que la morfología considerada normal no es única. Corrado et al.\ \cite{corrado2009twelve} documentan que en atletas altamente entrenados la bradicardia sinusal alcanza prevalencias de hasta el 80\,\%, el bloqueo auriculoventricular de primer grado el 35\,\% y la repolarización temprana entre el 50\,\% y el 80\,\%, sin que ello constituya patología. La frontera entre variante fisiológica y hallazgo patológico depende del contexto demográfico del sujeto, lo que subraya la necesidad de parametrizar dicho contexto en cualquier generador de señales sintéticas.
 
 \subsection{Paradigmas de modelado de la señal electrocardiográfica}
 
@@ -25,7 +25,7 @@ Descienden directamente del formalismo de Hodgkin-Huxley \cite{hodgkin1952quanti
 
 \subsubsection{Modelos fenomenológicos dinámicos}
 
-Renuncian a describir el mecanismo celular para centrarse en reproducir la forma de la onda. El referente del área es el modelo de McSharry et al. \cite{mcsharry2003dynamical}, que genera la señal mediante un sistema de tres ecuaciones diferenciales ordinarias acopladas cuya trayectoria recorre un ciclo límite tridimensional. El modelo reproduce con realismo la variabilidad de la frecuencia cardíaca y permite prescribir el espectro de potencia de los intervalos R-R.
+Renuncian a describir el mecanismo celular para centrarse en reproducir la forma de la onda. El referente del área es el modelo de McSharry et al.\ \cite{mcsharry2003dynamical}, que genera la señal mediante un sistema de tres ecuaciones diferenciales ordinarias acopladas cuya trayectoria recorre un ciclo límite tridimensional. El modelo reproduce con realismo la variabilidad de la frecuencia cardíaca y permite prescribir el espectro de potencia de los intervalos R-R.
 
 Dos aspectos metodológicos de ese trabajo son relevantes aquí: los instantes y amplitudes de los eventos P-QRS-T se fijaron a partir del análisis visual de un ECG típico de un sujeto normal, y la comparación con señales reales es cualitativa, sin métricas de error reportadas \cite{mcsharry2003dynamical}.
 
@@ -49,15 +49,15 @@ La elección de la función gaussiana como primitiva morfológica se sustenta en
 
 \subsection{El volumen de datos como limitante del diagnóstico asistido}
 
-El desempeño de los modelos de clasificación automática de arritmias depende críticamente de la cantidad, la diversidad y la calidad de los datos anotados disponibles. Conviene precisar por qué este constituye un problema real y no un supuesto.
+El desempeño de los modelos de clasificación automática de arritmias depende críticamente de la cantidad, la diversidad y la calidad de los datos anotados disponibles. Esta sección documenta por qué constituye un problema real.
 
 La MIT-BIH Arrhythmia Database \cite{moody2001impact} fue el primer conjunto estándar de acceso público y sigue siendo el referente de facto: reúne aproximadamente 110.000 anotaciones verificadas sobre 109.000 complejos QRS y ha sido empleada en cerca de 500 centros de investigación desde 1980. Su propia historia ilustra el costo del etiquetado: la anotación fue manual y verificada por cardiólogos, y 33 latidos distribuidos en 6 registros quedaron sin clasificar por desacuerdo entre especialistas. La etiqueta clínica no es un dato disponible sin costo, ni está exenta de ambigüedad.
 
 A esta escasez se suma el desbalance de clases. Una base construida a partir de registros Holter refleja la prevalencia natural de cada condición, de modo que las patologías infrecuentes quedan representadas por un número reducido de ejemplos, precisamente aquellas cuya detección automática tendría mayor valor clínico.
 
-La relevancia de este problema se aprecia en la epidemiología. Fox et al. \cite{fox2001coronary} determinaron que la enfermedad arterial coronaria fue la etiología del 52\% de los casos incidentes de insuficiencia cardíaca en población general, y que el 25\% de esos casos no había sido reconocido como coronario antes de la angiografía. El margen de mejora diagnóstica es sustantivo, y depende de herramientas entrenadas sobre datos suficientes.
+La relevancia de este problema se aprecia en la epidemiología. Fox et al.\ \cite{fox2001coronary} determinaron que la enfermedad arterial coronaria fue la etiología del 52\,\% de los casos incidentes de insuficiencia cardíaca en población general, y que el 25\,\% de esos casos no había sido reconocido como coronario antes de la angiografía. El margen de mejora diagnóstica es sustantivo, y depende de herramientas entrenadas sobre datos suficientes.
 
-Finalmente, la diversidad demográfica constituye una dimensión adicional del mismo problema. Rijnbeek et al. \cite{rijnbeek2001normal} establecieron que los parámetros del ECG pediátrico difieren radicalmente de los del adulto, y las guías de la AHA \cite{rautaharju2009aha} documentan diferencias sexuales sistemáticas en la repolarización ventricular. Un modelo entrenado sobre una población estrecha hereda ese sesgo. La generación sintética parametrizada permite, en principio, poblar deliberadamente las regiones del espacio demográfico que los datos reales cubren de forma insuficiente.
+Finalmente, la diversidad demográfica constituye una dimensión adicional del mismo problema. Rijnbeek et al.\ \cite{rijnbeek2001normal} establecieron que los parámetros del ECG pediátrico difieren radicalmente de los del adulto, y las guías de la AHA \cite{rautaharju2009aha} documentan diferencias sexuales sistemáticas en la repolarización ventricular. Un modelo entrenado sobre una población estrecha hereda ese sesgo. La generación sintética parametrizada permite, en principio, poblar deliberadamente las regiones del espacio demográfico que los datos reales cubren de forma insuficiente.
 
 \subsection{Enfoques supervisados y no supervisados en la generación de señales}
 
@@ -73,7 +73,7 @@ Existe además una dificultad frecuentemente omitida: un modelo generativo entre
 
 El enfoque adoptado en esta investigación no pertenece a ninguna de las dos categorías anteriores. El generador paramétrico es un modelo directo y determinista cuyos parámetros se estiman mediante optimización numérica sobre latidos reales empleados como semilla, procedimiento de ajuste de curvas y no de aprendizaje estadístico. Su propiedad distintiva es que la etiqueta se conoce por construcción: los parámetros que generan la señal constituyen ellos mismos su descripción morfológica completa.
 
-La convergencia entre ambos mundos está documentada. Golany et al. \cite{golany2020simgans} proponen SimGANs, arquitectura que incorpora un simulador fisiológico basado en ecuaciones diferenciales dentro del entrenamiento adversario, y reportan mejoras en la clasificación de latidos frente a métodos previos. Que el estado del arte en generación profunda incorpore explícitamente simuladores fisiológicos refuerza la pertinencia de disponer de generadores paramétricos bien calibrados.
+La convergencia entre ambos mundos está documentada. Golany et al.\ \cite{golany2020simgans} proponen SimGANs, arquitectura que incorpora un simulador fisiológico basado en ecuaciones diferenciales dentro del entrenamiento adversario, y reportan mejoras en la clasificación de latidos frente a métodos previos. Que el estado del arte en generación profunda incorpore explícitamente simuladores fisiológicos refuerza la pertinencia de disponer de generadores paramétricos bien calibrados.
 
 \subsection{Métricas de validación de señales sintéticas}
 
@@ -83,7 +83,7 @@ La \textbf{correlación de Pearson} cuantifica la concordancia de forma entre do
 
 El \textbf{error cuadrático medio} y su raíz cuantifican la discrepancia punto a punto y sí penalizan desplazamientos y cambios de escala. Complementan a la correlación precisamente en aquello que esta no mide. Reportar ambas es necesario; reportar solo una induce a error.
 
-El \textbf{análisis en el dominio de la frecuencia} evalúa si la señal sintética reproduce el contenido espectral del original. En el contexto electrocardiográfico, la variabilidad de la frecuencia cardíaca constituye el objeto de análisis espectral por excelencia. Shaffer y Ginsberg \cite{shaffer2017overview} sistematizan sus métricas y valores normativos, advirtiendo que las medidas obtenidas en ventanas de distinta duración no son intercambiables. Sundas et al. \cite{sundas2025hrv} documentan, en una revisión de alcance de cinco décadas, la ausencia persistente de protocolos estandarizados de medición, lo que obliga a explicitar el procedimiento empleado en cada estudio.
+El \textbf{análisis en el dominio de la frecuencia} evalúa si la señal sintética reproduce el contenido espectral del original. En el contexto electrocardiográfico, la variabilidad de la frecuencia cardíaca constituye el objeto de análisis espectral por excelencia. Shaffer y Ginsberg \cite{shaffer2017overview} sistematizan sus métricas y valores normativos, advirtiendo que las medidas obtenidas en ventanas de distinta duración no son intercambiables. Sundas et al.\ \cite{sundas2025hrv} documentan, en una revisión de alcance de cinco décadas, la ausencia persistente de protocolos estandarizados de medición, lo que obliga a explicitar el procedimiento empleado en cada estudio.
 
 \subsection{Dinámica latido a latido y correlaciones de largo alcance}
 

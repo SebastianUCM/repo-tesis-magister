@@ -8,7 +8,7 @@ Todos los resultados numéricos de este documento se obtienen con el código del
 
 \subsubsection{Entorno}
 
-Los resultados se obtuvieron con Python 3.12.4, NumPy 2.1.3 y SciPy 1.16.0 en Windows, sobre un procesador Intel Core i7-7700HQ de cuatro núcleos. El archivo \texttt{scripts/generador/requirements.txt} fija esas versiones de NumPy y SciPy, porque L-BFGS-B converge a puntos ligeramente distintos entre versiones (Subsección~\ref{sec:mp}). La validación con una red neuronal requiere además PyTorch, y la medición independiente de intervalos, NeuroKit2. Las bases MIT-BIH, PTB-XL y PTB-XL+ se descargan de PhysioNet y no forman parte del repositorio.
+Los resultados se obtuvieron con Python 3.12.4, NumPy 2.1.3 y SciPy 1.16.0 en Windows, sobre un procesador Intel Core i7-7700HQ de cuatro núcleos. El archivo \texttt{scripts/generador/requirements.txt} fija esas versiones de NumPy y SciPy, porque L-BFGS-B converge a puntos ligeramente distintos entre versiones (Sección~\ref{sec:mp}). La validación con una red neuronal requiere además PyTorch, y la medición independiente de intervalos, NeuroKit2. Las bases MIT-BIH, PTB-XL y PTB-XL+ se descargan de PhysioNet y no forman parte del repositorio.
 
 El código incluye diez pruebas automatizadas (\texttt{pytest scripts/generador/tests}) que comprueban el gradiente analítico contra diferencias finitas, la equivalencia de la síntesis de la señal continua con la suma completa de los latidos, y la verificación y la calibración del motor de reglas.
 

@@ -141,7 +141,7 @@ Las etiquetas se construyen exclusivamente sobre intervalos morfológicos. El ex
 
 Los valores de QT que impone el motor son intervalos \textbf{sin corregir}, referidos a un intervalo R-R de 850~ms. Los umbrales clínicos de QT prolongado que suelen citarse se definen sobre el QT \emph{corregido} por frecuencia cardíaca: Rautaharju et al.\ \cite{rautaharju2009aha} recomiendan considerar prolongado \emph{«the adjusted QT of 460 ms or longer in women and 450 ms or longer in men»}. Comparar los valores de este motor contra esos umbrales es comparar dos magnitudes distintas.
 
-De ello se sigue algo que conviene enunciar antes de que se lea como un defecto: una fracción de los sujetos del grupo control presenta intervalos QT por encima de 450~ms. No es un error de etiquetado. Un percentil 98 de una población sana y un umbral clínico de decisión son objetos diferentes y no tienen por qué coincidir; el propio Rautaharju presenta sus límites como \emph{«a practical compromise»}. Este trabajo no calcula ningún QT corregido: hacerlo exigiría elegir entre las fórmulas de corrección disponibles, y esa elección cambia el resultado y requiere una justificación propia.
+En consecuencia, una fracción de los sujetos del grupo control presenta intervalos QT por encima de 450~ms. No es un error de etiquetado. Un percentil 98 de una población sana y un umbral clínico de decisión son objetos diferentes y no tienen por qué coincidir; el propio Rautaharju presenta sus límites como \emph{«a practical compromise»}. Este trabajo no calcula ningún QT corregido: hacerlo exigiría elegir entre las fórmulas de corrección disponibles, y esa elección cambia el resultado y requiere una justificación propia.
 
 \subsubsection{Verificación}
 
@@ -172,7 +172,7 @@ El procedimiento consta de cuatro etapas:
 
 \begin{enumerate}
     \item \textbf{Selección de semillas.} Extracción de los latidos anotados como sinusales normales (símbolo \texttt{N}) del registro, descartando latidos ectópicos, artefactos y marcas de ritmo. Del registro 100 se obtienen así 2.237 latidos de las 2.239 anotaciones normales. Los dos restantes se descartan por motivos distintos: el último latido del registro, porque el recorrido de las anotaciones excluye la primera y la última como precaución frente a los bordes —y en este registro la primera es un marcador de ritmo, no un latido—, y un latido cuya ventana de extracción comienza antes del inicio de la señal.
-    \item \textbf{Segmentación y normalización.} Ventana asimétrica respecto del pico R anotado, de 250 ms antes y 500 ms después, es decir 270 muestras a la frecuencia de muestreo de 360 Hz del registro. La asimetría se sigue de la fisiología del complejo P-QRS-T, y el efecto de haber reemplazado la ventana centrada que se empleó en una iteración anterior se cuantifica en la Subsección \ref{sec:validez}. Cada latido se normaliza mediante puntuación Z, de modo que las métricas resulten independientes de la ganancia del canal y comparables entre registros.
+    \item \textbf{Segmentación y normalización.} Ventana asimétrica respecto del pico R anotado, de 250~ms antes y 500~ms después, es decir 270 muestras a la frecuencia de muestreo de 360~Hz del registro. La asimetría se sigue de la fisiología del complejo P-QRS-T, y el efecto de haber reemplazado la ventana centrada que se empleó en una iteración anterior se cuantifica en la Subsección \ref{sec:validez}. Cada latido se normaliza mediante puntuación Z, de modo que las métricas resulten independientes de la ganancia del canal y comparables entre registros.
     \item \textbf{Ajuste.} Optimización independiente de los veintidós parámetros del modelo para cada latido, minimizando el error cuadrático medio mediante L-BFGS-B \cite{byrd1995limited} con restricciones de caja fisiológicas.
     \item \textbf{Evaluación.} Cálculo de las métricas sobre el par formado por el latido real y su reconstrucción sintética.
 \end{enumerate}
@@ -209,7 +209,7 @@ Se establecen los siguientes criterios de aceptación:
 
 \begin{itemize}
     \item Correlación de Pearson media superior a 0,95, con desviación estándar inferior a 0,05.
-    \item Al menos el 90\% de los latidos con correlación individual superior a 0,95.
+    \item Al menos el 90\,\% de los latidos con correlación individual superior a 0,95.
     \item Ausencia de latidos con parámetros fuera de los rangos fisiológicos definidos. Un parámetro que converge exactamente sobre su cota se considera dentro del rango, pero no se da por determinado por los datos: esa situación se cuantifica aparte, mediante el control de saturación que se describe a continuación.
 \end{itemize}
 
