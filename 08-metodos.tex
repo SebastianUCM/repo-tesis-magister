@@ -119,7 +119,7 @@ Onda P & 1,396 & 1,284--1,516 & 1,396 / 1,324 & 114,4--195,4 \\ \hline
 \label{tab:calibracion}
 \end{table}
 
-Devuelta a la escala clínica con estos factores, la plantilla tiene un PR de 158~ms, un QRS de 82~ms y una onda P de 108~ms, valores normales para el sujeto del registro 100. Sin la calibración, el desvío hacia arriba del PR, que el motor impone en 241,5~ms, equivalía a unos 188~ms clínicos: un intervalo normal etiquetado como prolongado. La primera cohorte de este trabajo se generó sin calibrar, y se conserva como referencia reproducible.
+Devuelta a la escala clínica con estos factores, la plantilla tiene un PR de 158~ms, un QRS de 82~ms y una onda P de 108~ms, valores normales para el sujeto del registro 100. Sin la calibración, el desvío hacia arriba del PR, que el motor impone en 241,5~ms, equivalía a unos 188~ms clínicos: un intervalo normal etiquetado como prolongado. La primera cohorte de este trabajo se generó sin calibrar, y se conserva como referencia reproducible. De los 150 registros empleados en la calibración, 23 pertenecen a los \emph{folds} 9 y 10, que constituyen el conjunto de prueba de la validación con una red neuronal (Subsección~\ref{sec:met_red}). Al repetir el cálculo sobre los 150 latidos más parecidos a la plantilla fuera de esos \emph{folds}, los factores resultan 1,295 para el PR, 0,808 para el QRS, 0,951 para el QT y 1,409 para la onda P: una diferencia del 1\,\% o menor, inferior a la incertidumbre de la propia estimación. Los resultados reportados se obtuvieron con los factores de la Tabla~\ref{tab:calibracion}.
 
 \subsubsection{Rasgos impuestos y rasgos desviables}
 
